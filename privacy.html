@@ -3,42 +3,107 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FuzzyNug Studio: Privacy Policy</title>
+<title>Fuzzy Studio: Privacy Policy</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <h1><span class="a">FuzzyNug</span> <span class="b">Studio</span></h1>
-  <p><strong>Privacy policy</strong> &middot; effective 29 October 2026</p>
+  <nav class="nav" aria-label="Site"><a href="index.html">Home</a> &middot; <a href="privacy.html" aria-current="page">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="credits.html">Open-Source &amp; Credits</a></nav>
+  <h1><span class="a">Fuzzy</span> <span class="b">Studio</span></h1>
 
-  <p>FuzzyNug Studio ("the app") is a private Android music app used by its two creators. This page explains what data the app uses and what it does with it.</p>
 
-  <h2>No servers, no tracking</h2>
-  <p>The app has no server of its own. It does not send your data to the developers or to anyone else, and it has no ads, analytics or tracking. Data is never sold.</p>
+  <p><strong>Privacy Policy</strong> &middot; effective 2026-11-29</p>
 
-  <h2>Google user data</h2>
+  <p>This policy explains what data Fuzzy Studio ("the app") uses, why, where it goes, how long it is kept, and how to remove it. The app is in private testing and is not on Google Play. Some features below are optional, switched off until you use them, or only available to invited testers; each is described as the app works today.</p>
+
+  <h2>Summary</h2>
   <ul>
-    <li><strong>What is accessed:</strong> when you connect Google Drive, the app asks Google for access to your Drive (<code>https://www.googleapis.com/auth/drive</code>) and reads your account's name and email address so it can show which account is connected.</li>
-    <li><strong>How it is used:</strong> the app looks for (or creates) one folder called <em>FuzzyNug Studio</em>, with <em>Samples</em>, <em>Projects</em>, <em>Recordings</em> and <em>Exports</em> inside, and works only inside it. It lists, downloads and uploads files in that folder so you can use your samples and keep your songs. It does not open, change or delete your other files.</li>
-    <li><strong>Where it goes:</strong> files travel only between your phone and your own Google Drive. Nothing is shared with the developers or any third party.</li>
-    <li><strong>Storage on the phone:</strong> sign-in is handled by Google Play services on your phone. The app keeps the connected account's name and email and the folder IDs in its private storage on the phone, plus downloaded copies of samples.</li>
-    <li><strong>Limited Use:</strong> FuzzyNug Studio's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+    <li>Your music (projects, recordings, exports) is stored on your phone.</li>
+    <li>The app has no advertising, no analytics service and no crash-reporting service. We do not sell data.</li>
+    <li>Data leaves the phone only when you use a feature that needs it: Google Drive, the FuzzList community, Fuzz AI, Jam, the live data pages, or sharing. Each is listed below.</li>
+    <li>Billing is not active. The app has no purchase feature yet.</li>
+    <li>The app does not read your phone's location.</li>
   </ul>
 
-  <h2>Microphone and audio</h2>
-  <p>The microphone or USB audio input is used only while you use the Record screen or live monitoring. Recordings, projects and exports are saved on your phone. They only leave the phone if you upload them to your Google Drive folder or share them yourself.</p>
+  <h2>Data Kept on Your Phone</h2>
+  <p>Projects, recordings (takes), samples you download, exports, videos, settings, caches of data pages, and sign-in details for features you connect (see below) are stored in the app's private storage on the phone. Removing the app or clearing its data deletes them.</p>
 
-  <h2>Removing access and data</h2>
+  <h2>Microphone, USB Audio and Camera</h2>
   <ul>
-    <li>In the app: <em>Settings &rsaquo; Google Drive &rsaquo; Disconnect</em>.</li>
-    <li>In your Google Account: <a href="https://myaccount.google.com/connections">Third-party apps &amp; services</a>, then remove FuzzyNug Studio.</li>
-    <li>Delete the <em>FuzzyNug Studio</em> folder in Google Drive to remove the cloud copies. Uninstalling the app removes everything it stored on the phone.</li>
+    <li><strong>Microphone or USB audio input:</strong> used only when you use recording, live monitoring, vocal and similar pages. Audio is saved on your phone. It leaves the phone only if you upload it to your Google Drive, send it to FuzzList, or share it yourself.</li>
+    <li><strong>Camera:</strong> used only on the Video page. Video is saved on your phone and leaves it only if you share it.</li>
+    <li>Both permissions are asked for when needed and can be withdrawn in Android settings.</li>
   </ul>
+
+  <h2>Google Drive (Optional)</h2>
+  <ul>
+    <li><strong>What is accessed:</strong> when you connect Google Drive, the app asks Google for access to Drive (<code>https://www.googleapis.com/auth/drive</code>) and reads the connected account's name and email address to show which account is connected.</li>
+    <li><strong>How it is used:</strong> the app finds or creates a folder called <em>FuzzyNug Studio</em> with <em>Samples</em>, <em>Projects</em>, <em>Recordings</em> and <em>Exports</em> inside. To find that folder tree, it reads the names and IDs of the folders in your Drive on your phone. It lists, downloads and uploads files only inside that folder: your sample library, your songs and takes, and your exports. It does not open, change or delete your other files.</li>
+    <li><strong>When:</strong> when you connect, scan, download, upload or sync, and in a background check about every 15 minutes while Drive is connected, which looks for changes made by another person using the same folder and shows a notification.</li>
+    <li><strong>Where it goes:</strong> files travel between your phone and your own Google Drive. The app does not send Drive files or Google account data to the app's own servers.</li>
+    <li><strong>Limited Use:</strong> Fuzzy Studio's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+    <li><strong>Disconnect:</strong> in the app, Settings, Google Drive, Disconnect (this also withdraws the app's access and clears the saved account details on the phone). You can also remove access in your <a href="https://myaccount.google.com/connections">Google Account connections</a>. Files already in Drive stay until you delete them there.</li>
+  </ul>
+
+  <h2>FuzzList Community (Optional, Invitation Only)</h2>
+  <p>FuzzList is a private community inside the app. You can only join with an invitation code. It uses the app's own server at <code>fuzzystudio.app</code>, which runs on a dedicated server rented from a hosting company (OVH). The following applies only if you join.</p>
+  <ul>
+    <li><strong>Account:</strong> the invitation code, a username, a password, an optional email address (used only to send a password-reset link), the display name given in your invitation, a device name and ID, and the public half of a key created on your phone. The private key stays in the phone's secure key storage. The password is sent when you sign in and is stored on the server only as a salted hash.</li>
+    <li><strong>Approximate country:</strong> worked out from your connection's IP address at sign-in with a local database (DB-IP). Only a two-letter country code is stored, not the IP address.</li>
+    <li><strong>Presence:</strong> while the app is open and you are signed in, it tells the server whether you are active or away, and whether you set yourself as ready to jam. Other members can see this.</li>
+    <li><strong>Activity:</strong> which tools you use and for roughly how long, plus takes, saves and exports as counts, with the app version. Other members see tool use and rough time, and the tool you are in while online; the owner sees the detailed history. It does not include passwords, keystrokes, microphone audio, message text, GPS or other apps. The sign-in screen lists what membership shares before anything is collected.</li>
+    <li><strong>Messages, friends and rooms:</strong> message text, friend requests, blocks and room chat are stored on the server. They are protected by TLS in transit but are <strong>not end-to-end encrypted</strong>: the person who runs the server could read them.</li>
+    <li><strong>Shared songs and takes:</strong> when you tap Share, the song files and the takes it uses are uploaded to private storage on the server, with version history. Other members you add can download them. A file already downloaded cannot be taken back.</li>
+    <li><strong>Notifications:</strong> the app checks the server for new items about every 15 minutes while closed. In builds that include push notifications, your phone's Firebase Cloud Messaging token (Google) is sent to the server so that notifications can be delivered through Google. Notification texts do not contain message text.</li>
+    <li><strong>Retention (current settings):</strong> detailed activity events are kept for 400 days and daily totals for 5 years. Messages have no automatic deletion yet. Song versions and takes are kept while the project exists; a removed project can be restored for 30 days and is then purged. The server keeps daily backups; 30 snapshots are kept.</li>
+    <li><strong>Limits:</strong> up to 5 GB per member and 500 MB per file.</li>
+    <li><strong>Leave or delete:</strong> Collab, FuzzList, Me, Sign out ends this phone's sign-in and deletes its keys. To ask for your account and its data to be removed, contact us (see below). Your own songs and takes on your phone are never touched by the server.</li>
+  </ul>
+
+  <h2>Fuzz AI (Optional, Preview)</h2>
+  <p>The Fuzz AI assistant turns a typed request (up to 300 characters) into music parts. It is a preview limited to certain accounts and has an on/off switch. When you send a request, the app sends the request text and a small summary of the song (tempo, meter, playhead position, loop, identifiers of the parts Fuzz made, and which sounds the app supports) to the app's server. It does not send notes or track names. Simple requests are handled by the server's own rules. Only when the words are unclear, and only if a model is set up on the server, the request text and a small context are sent to an AI model provider to interpret the request. The server counts usage per account.</p>
+
+  <h2>Jam (Optional)</h2>
+  <p>Jam links phones to play in time together. Phones on the same Wi-Fi find each other with local network broadcasts, and phones nearby can find each other with Google Nearby Connections (Bluetooth and Wi-Fi Direct, through Google Play services). What is shared with the other phones: your player name, role, tempo and bar clock, the notes you play, and connection timing. When a jam is started from a FuzzList room, the host phone's local connection details are stored on the room record on the app's server for room members. Bluetooth, nearby-device and, on some Android versions, location permissions are requested only so that Android allows scanning; the app does not read your location.</p>
+
+  <h2>Health Connect (Optional)</h2>
+  <p>The Human page can turn readings from your watch into sound. It only reads data that your watch's app has shared into Android Health Connect, only the types you allow (for example heart rate, sleep, steps, breathing), and never writes or deletes anything. The readings are used while the page is open and are not uploaded, not sent to any server or AI, not shared and not sold. You can withdraw each permission in Health Connect. The app is not a medical app.</p>
+
+  <h2>World-Data and Media Pages (Optional)</h2>
+  <p>These pages fetch public data over the internet. The service you reach can see your phone's IP address and the app's name and version. The app sends no account details to them.</p>
+  <ul>
+    <li><strong>Weather:</strong> the coordinates of a place picked from the app's own place list go to Open-Meteo for forecast, air-quality, marine and archive data.</li>
+    <li><strong>Flights:</strong> the map area around the chosen airport goes to the OpenSky Network.</li>
+    <li><strong>Transit:</strong> built-in cities need no download. For other cities the map area goes to the Overpass API (OpenStreetMap data) and the result is kept on the phone.</li>
+    <li><strong>Earth and space data (Elements):</strong> public feeds from agencies such as NOAA, USGS, NASA, GFZ, the UK Environment Agency, Hub'Eau, the Japan Meteorological Agency and GeoNet.</li>
+    <li><strong>Radio:</strong> the community directory Radio Browser (api.radio-browser.info) for station lists, and the station's own server when you play it. The directory is told when a station starts playing. Some streams are not encrypted.</li>
+    <li><strong>TV:</strong> channel lists from the open iptv-org data, served through GitHub Pages, jsDelivr and GitHub, and each channel's own stream server when you watch. Some streams are not encrypted.</li>
+    <li><strong>Ham:</strong> a list of receivers fetched from a service run by the app's owner and from the hams.live directory. When you listen, the app connects to the volunteer-run receiver you chose and sends the listener name or callsign you typed in, which the receiver's operator can see.</li>
+    <li><strong>History:</strong> its data is stored in the app; nothing is fetched.</li>
+  </ul>
+
+  <h2>Sharing and Export</h2>
+  <p>When you share a mixdown, video or take, the app hands the file to the Android share sheet. The app you choose receives it and has its own privacy policy. Fuzzy Studio does not connect to those services itself.</p>
+
+  <h2>Permissions</h2>
+  <p>Microphone, camera, internet and network state, Bluetooth and nearby devices, location (scanning rules only), notifications, vibration, biometric unlock (the optional FuzzList fingerprint lock), wake lock, and Health Connect read permissions you grant one by one. Android lets you withdraw each one at any time.</p>
+
+  <h2>Third-Party Services</h2>
+  <p>By function, with the provider where your data goes: file storage (Google Drive), sign-in and nearby discovery (Google Play services), push delivery (Google Firebase Cloud Messaging, in builds that include it), community server hosting (OVH), AI model interpretation (a model provider, only if set up on the server), weather (Open-Meteo), aircraft positions (OpenSky Network), map data (OpenStreetMap through the Overpass API), public science and agency feeds (listed above), radio directory (Radio Browser), TV channel lists (iptv-org, GitHub, jsDelivr), and receiver directory (hams.live). Each is subject to its own terms and privacy policy.</p>
+
+  <h2>Security</h2>
+  <p>The app uses HTTPS for its own server and for Google. FuzzList sign-in uses a key stored in the phone's secure key storage, and an optional fingerprint lock. Passwords are stored as salted hashes. No method is perfectly secure.</p>
+
+  <h2>Children</h2>
+  <p>Fuzzy Studio is not directed to children under 13, and we do not knowingly collect personal data from them. If you believe a child has provided data, contact us and we will remove it.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the new version will be posted on this page with a new date.</p>
 
-  <footer><a href="index.html">FuzzyNug Studio</a> &middot; Contact: <a href="https://github.com/wa-sa-bi-san">github.com/wa-sa-bi-san</a></footer>
+  <h2>Contact</h2>
+  <p>Questions or requests about your data: <a href="https://github.com/wa-sa-bi-san">github.com/wa-sa-bi-san</a>.</p>
+
+  <footer><a href="index.html">Home</a> &middot; <a href="privacy.html" aria-current="page">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="credits.html">Open-Source &amp; Credits</a><br>Contact: <a href="https://github.com/wa-sa-bi-san">github.com/wa-sa-bi-san</a></footer>
 </main>
 </body>
 </html>
